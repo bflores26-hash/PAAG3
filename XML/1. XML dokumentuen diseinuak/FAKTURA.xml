@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Faktura>
+
+    <Izenburua>
+        <Euskara>Faktura</Euskara>
+        <Gaztelania>Factura</Gaztelania>
+    </Izenburua>
+
+    <Datuak>
+        <Data>Datuak</Data>
+        <Zenbakia>Zenbakia</Zenbakia>
+    </Datuak>
+
+    <Bezeroa>
+        <Izena>Izena</Izena>
+        <IFK_NAN>NAN</IFK_NAN>
+        <Helbidea></Helbidea>
+        <Herria></Herria>
+    </Bezeroa>
+
+    <Produktuak>
+        <Produktua>
+            <Kopurua></Kopurua>
+            <Azalpena></Azalpena>
+            <Prezioa></Prezioa>
+            <Zenbatekoa></Zenbatekoa>
+        </Produktua>
+    </Produktuak>
+
+    <Guztizkoa>
+        <Baldintzak></Baldintzak>
+        <Totala></Totala>
+        <BEZ></BEZ>
+        <IVA></IVA>
+        <OrdaintzekoGuztira></OrdaintzekoGuztira>
+    </Guztizkoa>
+
+</Faktura>

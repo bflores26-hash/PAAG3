@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <title>Lasterketako galdetegia</title>
+</head>
+<body>
+
+    <h1>Lasterketako galdetegia</h1>
+
+    <label for="Izena">izena:</label>
+    <input type="text" id="Izena"><br><br>
+
+    <label for="Abizena">abizena:</label>
+    <input type="text" id="Abizena"><br><br>
+
+    <label>sexua:</label>
+    <input type="radio" id="Gizonezkoa" name="sexua" value="Gizonezkoa">
+    <label for="Gizonezkoa">Gizonezkoa</label>
+
+    <input type="radio" id="Emakumezkoa" name="sexua" value="Emakumezkoa">
+    <label for="Emakumezkoa">Emakumezkoa</label><br><br>
+
+    <input type="checkbox" id="informazioa">
+    <label for="informazioa">Informazioa jaso nahi dut</label><br><br>
+
+    <button type="button" onclick="balidatu()">Bidali</button>
+
+    <p id="mezua"></p>
+
+    <script>
+        function balidatu() {
+            let izena = document.getElementById("Izena").value;
+            let abizena = document.getElementById("Abizena").value;
+            let sexua = document.querySelector('input[name="sexua"]:checked');
+            let mezua = document.getElementById("mezua");
+
+            if (izena == "" || abizena == "" || !sexua) {
+                mezua.innerText = "Ez da bete informazio guztia.";
+            } else {
+                mezua.innerText = "Eskerrik asko " + izena + ", zure informazioa bidali da. ";
+            }
+        }
+    </script>
+
+</body>
+</html>

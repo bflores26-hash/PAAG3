@@ -1,0 +1,36 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Pelikula>
+
+    <FichaTeknica>
+        <Zuzendaria>
+            <Izena>Guillermo del Toro</Izena>
+            <Izena>Mark Gustafson</Izena>
+        </Zuzendaria>
+        <Herrialdea>Estados Unidos</Herrialdea>
+
+        <Urtea>2022</Urtea>
+        <EstreinaldiData>25-11-2022</EstreinaldiData>
+
+        <Generoa>
+            <Mota>Drama</Mota>
+            <Mota>Fantastikoa</Mota>
+        </Generoa>
+
+        <Gidoia>
+            <Egilea>Guillermo del Toro</Egilea>
+            <Egilea>Patrick McHale</Egilea>
+            <Oinarritua>Carlo Collodiren istorioan</Oinarritua>
+        </Gidoia>
+
+        <Iraupena unitatea="minutu">117</Iraupena>
+    </FichaTeknica>
+
+    <Sinopsia>
+        Durante el auge del fascismo en la Italia de Mussolini,
+        un niño de madera resucitado por arte de magia lucha
+        por estar a la altura de las expectativas de su padre.
+    </Sinopsia>
+
+</Pelikula>

@@ -1,0 +1,23 @@
+
+{
+  "autoak": [
+    {
+      "marka": "BMW",
+      "modeloa": "Serie 3",
+      "kilometrajea": 85000,
+      "urtea": 2012
+    },
+    {
+      "marka": "Audi",
+      "modeloa": "A4",
+      "kilometrajea": 65000,
+      "urtea": 2021
+    },
+    {
+      "marka": "Mercedes",
+      "modeloa": "Clase A",
+      "kilometrajea": 45000,
+      "urtea": 2019
+    }
+  ]
+}

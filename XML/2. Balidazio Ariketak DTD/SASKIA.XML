@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE saskia SYSTEM "saski.dtd">
+
+<saskia>
+
+    <produktua id="P001">
+        <izena>Ordenagailua</izena>
+        <kantitatea>1</kantitatea>
+        <prezioa>750</prezioa>
+    </produktua>
+
+    <produktua id="P002">
+        <izena>Sagua</izena>
+        <kantitatea>2</kantitatea>
+        <prezioa>25</prezioa>
+    </produktua>
+
+    <produktua id="P003">
+        <izena>Teklatua</izena>
+        <kantitatea>1</kantitatea>
+        <prezioa>40</prezioa>
+    </produktua>
+
+</saskia>

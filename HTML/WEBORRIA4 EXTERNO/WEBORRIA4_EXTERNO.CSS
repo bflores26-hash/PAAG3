@@ -1,0 +1,79 @@
+
+body {
+    margin: 0;
+}
+
+.goiburua {
+    background-color: rgb(204, 250, 144);
+    height: 90px;
+    text-align: center;
+    line-height: 90px;
+    border: 2px solid rgb(172, 225, 181);
+    border-radius: 10px;
+    margin: 6px;
+}
+
+.edukia {
+    display: flex;
+    margin-top: 20px;
+}
+
+.menua {
+    background-color: rgb(250, 190, 190);
+    width: 21%;
+    height: 495px;
+    text-align: center;
+    padding-top: 25px;
+    border: 2px solid rgb(0, 255, 42);
+    border-radius: 10px;
+    margin-left: 6px;
+}
+
+.zerrenda {
+    background-color: rgb(235, 255, 195);
+    width: 76%;
+    height: 455px;
+    margin-left: 22px;
+    padding: 20px 12px;
+    border: 2px solid rgb(0, 255, 42);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.lerroa1 {
+    background-color: rgb(165, 205, 225);
+    height: 105px;
+    margin: 18px 8px;
+    padding: 0 15px;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.lerroa2 {
+    background-color: rgb(180, 215, 235);
+    height: 100px;
+    margin: 22px 12px;
+    padding: 0 15px;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.lerroa3 {
+    background-color: rgb(155, 200, 220);
+    height: 110px;
+    margin: 18px 6px;
+    padding: 0 15px;
+    text-align: left;
+    border-radius: 10px;
+}
+
+.oina {
+    background-color: rgb(220, 250, 180);
+    height: 70px;
+    text-align: center;
+    line-height: 70px;
+    border: 2px solid rgb(0, 255, 42);
+    border-radius: 10px;
+    margin: 28px 6px 6px;
+}
+
